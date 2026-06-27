@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="一个本地保存、支持分类、练习、错题、朗读与 JSON 备份的个人英语词汇工具。" />
+    <link rel="icon" href="data:," />
+    <title>个人英语词汇背诵系统</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell" aria-live="polite"></div>
+
+    <div id="modal" class="modal" hidden>
+      <div class="modal__backdrop" data-action="close-modal"></div>
+      <section class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div id="modal-content"></div>
+      </section>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <input id="json-file-input" type="file" accept="application/json,.json" hidden />
+
+    <script src="app.js"></script>
+  </body>
+</html>
